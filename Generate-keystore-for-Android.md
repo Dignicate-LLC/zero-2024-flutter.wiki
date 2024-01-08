@@ -1,8 +1,8 @@
 ## Password Generator
 https://my.norton.com/extspa/passwordmanager?path=pwd-gen
 
-16 letters, all checked
-
+Sixteen (16) letters, all checked.
+Keep the generated one.
 
 ## Generate keystore
 
