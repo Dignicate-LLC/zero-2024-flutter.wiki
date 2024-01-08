@@ -13,4 +13,4 @@ keytool -genkey -v -keystore [File name].jks -keyalg RSA \
         -keysize 2048 -validity 10000 -alias [Name of Alias]
 ```
 
-
+Need to generate those as per environments (debug, staging, release).
