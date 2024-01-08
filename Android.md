@@ -1,2 +1,2 @@
 - [Generate Keystore](https://github.com/dignicate/zero-2024-flutter/wiki/Generate-keystore-for-Android)
-- 
+-
